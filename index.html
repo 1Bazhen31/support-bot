@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Чат-бот поддержки магазина «Посылка»</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <main class="chat">
+    <header class="chat__header">
+      <h1 class="chat__title">Поддержка «Посылки»</h1>
+      <button type="button" id="clear" class="button button--ghost">Очистить чат</button>
+    </header>
+    <section id="messages" class="chat__messages" aria-live="polite"></section>
+    <p id="typing" class="typing" hidden>Бот печатает</p>
+    <p id="error" class="error" role="alert"></p>
+    <form id="form" class="form" novalidate>
+      <input id="input" class="form__input" type="text" placeholder="Например: где мой заказ?" aria-label="Сообщение" autocomplete="off">
+      <button id="send" class="button" type="submit">Отправить</button>
+    </form>
+  </main>
+</body>
+</html>
